@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "74574326717",
+    "project_id": "mony-fn26",
+    "storage_bucket": "mony-fn26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74574326717:android:b2170d54bd2083093380d4",
+        "android_client_info": {
+          "package_name": "com.rentmelay.rent_me_lao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaOtuUbQBXq3u8Tl438Yde0jjVPtuQT8k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
